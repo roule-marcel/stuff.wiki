@@ -3,6 +3,7 @@
 * **Base mobile** : fonctionnelle
 * **Electronique** : filasse ou PCB chine
 * **Archi** : FPGA avec MCU + Raspi avec bidules vision et linux
+* **Recharge** : Pas en utilisation (remplacement de batterie et recharge offline)
 * **Structure** : 
     * Roues + moyeux ? 
     * Bois peint + tubes alus (un peu plus gros que moi...) -> il faut que la cam soit présente ! (taille caractéristique pour se distinguer d'un roomba)
@@ -20,7 +21,10 @@
         * shell script côté raspi pour envoi sur serie au MCU
 * **Apps** : 
     * WebApp HTML5 = Telecommande + debugger sur tablette/smartphone
-
+* **Demo** :
+    * **Navigation** : Ronde à l'odo + fusion recalibration par quelques PC visuelles (HoG + VLAT)
+    * **Fixe** : Montre la programmation, la modularité, la recharge batterie, l'archi interne
+    * **Servo** : pretexte, juste quelques peripheriques (_e.g._, bi-caméra ...)
 
 
 
