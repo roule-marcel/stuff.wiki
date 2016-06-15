@@ -6,7 +6,7 @@
 * **Structure** : 
     * Roues + moyeux ? 
     * Bois peint + tubes alus (un peu plus gros que moi...) -> il faut que la cam soit présente ! (taille caractéristique pour se distinguer d'un roomba)
-    * Structure porteuse octogonale + joues en MDF 3mm (pas porteuses)... reflechir à où on peut du coup mettre des servo et autres trucs lourds
+    * Structure porteuse octogonale + joues en MDF 3mm (pas porteuses, mais peuvent etre porteuses au besoin)... reflechir à où on peut du coup mettre des servo et autres trucs lourds
 * **Branchement servo** (juste pour montrer qu'on peut facilement ajouter, pas forcément d'appli)
 * **Editeur** + **compilo** EDGAR : 
     * Compiler du C avec des petites librairies (OpenCV, OpenMP, ...)
