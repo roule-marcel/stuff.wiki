@@ -6,6 +6,15 @@
 * Structure : 
     * Roues + moyeux ? 
     * Bois peint + tubes alus (un peu plus gros que moi...)
+* Branchement servo
+* Editeur + compilo EDGAR : 
+    * Compiler du C avec des petites librairie (OpenCV, OpenMP, ...)
+    * Socket entre threads automatique (avec lien de type réseau)
+    * Communication avec des websocket pour appli web
+* Apps : 
+    * Telecommande + debugger sur tablette/smartphone
+
+
 
 
 # Etape 2 : 
