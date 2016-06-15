@@ -1,4 +1,4 @@
-# Etape 1 : Proto pour salons
+# Etape 1 : OCTOBRE 2016 - Proto pour salons
 
 * **Base mobile** : fonctionnelle
 * **Electronique** : filasse ou PCB chine
@@ -19,7 +19,7 @@
         * scp des binaires sur la raspi
         * shell script côté raspi pour envoi sur serie au MCU
 * **Apps** : 
-    * Telecommande + debugger sur tablette/smartphone
+    * WebApp HTML5 = Telecommande + debugger sur tablette/smartphone
 
 
 
