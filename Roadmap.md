@@ -6,8 +6,8 @@
 * **Structure** : 
     * Roues + moyeux ? 
     * Bois peint + tubes alus (un peu plus gros que moi...) -> il faut que la cam soit présente ! (taille caractéristique pour se distinguer d'un roomba)
-* *Branchement servo* (juste pour montrer qu'on peut facilement ajouter, pas forcément d'appli)
-* *Editeur* + *compilo* EDGAR : 
+* **Branchement servo** (juste pour montrer qu'on peut facilement ajouter, pas forcément d'appli)
+* **Editeur** + **compilo** EDGAR : 
     * Compiler du C avec des petites librairies (OpenCV, OpenMP, ...)
     * Editeur graphique ok 
     * Socket entre threads automatique (avec lien de type réseau)
@@ -17,7 +17,7 @@
         * Compilation (cross-compil)
         * scp des binaires sur la raspi
         * shell script côté raspi pour envoi sur serie au MCU
-* *Apps* : 
+* **Apps** : 
     * Telecommande + debugger sur tablette/smartphone
 
 
