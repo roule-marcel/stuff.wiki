@@ -1,17 +1,23 @@
 # Etape 1 : Proto pour salons
 
-* Base mobile : fonctionnelle
-* Electronique : filasse ou PCB chine
-* Archi : FPGA avec MCU + Raspi avec bidules vision et linux
-* Structure : 
+* *Base mobile* : fonctionnelle
+* *Electronique* : filasse ou PCB chine
+* *Archi* : FPGA avec MCU + Raspi avec bidules vision et linux
+* *Structure* : 
     * Roues + moyeux ? 
-    * Bois peint + tubes alus (un peu plus gros que moi...)
-* Branchement servo
-* Editeur + compilo EDGAR : 
-    * Compiler du C avec des petites librairie (OpenCV, OpenMP, ...)
+    * Bois peint + tubes alus (un peu plus gros que moi...) -> il faut que la cam soit présente ! (taille caractéristique pour se distinguer d'un roomba)
+* *Branchement servo* (juste pour montrer qu'on peut facilement ajouter, pas forcément d'appli)
+* *Editeur* + *compilo* EDGAR : 
+    * Compiler du C avec des petites librairies (OpenCV, OpenMP, ...)
+    * Editeur graphique ok 
     * Socket entre threads automatique (avec lien de type réseau)
     * Communication avec des websocket pour appli web
-* Apps : 
+    * Déploiement ? 
+        * sudo apt-get install marcel-build-essentials
+        * Compilation (cross-compil)
+        * scp des binaires sur la raspi
+        * shell script côté raspi pour envoi sur serie au MCU
+* *Apps* : 
     * Telecommande + debugger sur tablette/smartphone
 
 
