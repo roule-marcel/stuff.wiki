@@ -1,9 +1,9 @@
 # Etape 1 : Proto pour salons
 
-* *Base mobile* : fonctionnelle
-* *Electronique* : filasse ou PCB chine
-* *Archi* : FPGA avec MCU + Raspi avec bidules vision et linux
-* *Structure* : 
+* **Base mobile** : fonctionnelle
+* **Electronique** : filasse ou PCB chine
+* **Archi** : FPGA avec MCU + Raspi avec bidules vision et linux
+* **Structure** : 
     * Roues + moyeux ? 
     * Bois peint + tubes alus (un peu plus gros que moi...) -> il faut que la cam soit présente ! (taille caractéristique pour se distinguer d'un roomba)
 * *Branchement servo* (juste pour montrer qu'on peut facilement ajouter, pas forcément d'appli)
